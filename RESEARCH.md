@@ -66,6 +66,8 @@ Candidate C — "Day 7: two leaves in your shoe, one on your keyboard. Not accid
 
 Decision: A wins the criterion-1/2 screen against B and C, carries the strongest single surprise, keeps one beat of damage and one beat of consequence, and finishes two clauses inside one breath.
 
+Additional scoring note: Candidate A's structural surprise — the plant has already placed a phone call and secured a human witness — operates at a meta-level that none of the title-saturated clusters attempt. The cactus-envy and generic-thirst clusters rely on static personification (a plant that *is* tough, a plant that *begs*); the photosynthesis/fern/potpourri clusters rely on wordplay. A's "called your mother" introduces a completed off-screen action with a named third party, turning the week of neglect into a procedural escalation. This makes the surprise legible without explanation (criterion 2), while the concrete damage ("Two leaves down, soil like a parking lot") and the conditional threat ("or she visits") keep the joke grounded in the felt week (criterion 4) and the plant's voice (criterion 3). No other candidate in the screened set combines an outside witness, quantified damage, and a conditional stake-raise in a single breath.
+
 3-word angle: called your mother
 Criterion 1: funny one-line text from houseplant to owner -> Day 7: called your mother
 Criterion 2: punchline through surprise not explanation -> She sided with me
